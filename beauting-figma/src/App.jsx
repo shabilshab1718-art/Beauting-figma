@@ -1,0 +1,13 @@
+
+import React from "react";
+import Hero from "./component/hero";
+
+function App() {
+  return (
+    <main className="min-h-screen w-full">
+      <Hero />
+    </main>
+  );
+}
+
+export default App;

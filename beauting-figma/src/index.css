@@ -1,0 +1,141 @@
+
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fffafa;
+}
+
+/* Main hero canvas */
+.beauty-hero {
+  width: 100%;
+  max-width: 1440px;
+  aspect-ratio: 1440 / 836;
+  position: relative;
+  overflow: hidden;
+  container-type: inline-size;
+  isolation: isolate;
+}
+
+/* Navbar: 1200 x 40 */
+.hero-navbar {
+  left: 8.333%;
+  top: 5.14%;
+  width: 83.333%;
+  height: 4.78%;
+}
+
+/* Background heading */
+.hero-background-title {
+  left: 8.26%;
+  top: 17.45%;
+  width: 83.5%;
+  height: 16%;
+  font-size: 5.28cqw;
+  line-height: 1;
+  letter-spacing: -0.2cqw;
+}
+
+/* Beauty model */
+.hero-model {
+  left: 50%;
+  top: 20.93%;
+  transform: translateX(-50%);
+  width: 45.83%;
+  height: 79.07%;
+}
+
+/* Makeup brush */
+.hero-brush {
+  right: -2%;
+  top: 19.6%;
+  width: 23%;
+  height: 35%;
+}
+
+/* Main heading */
+.hero-main-title {
+  left: 8.333%;
+  top: 41.29%;
+  width: 29.03%;
+}
+
+.hero-main-title h2 {
+  font-size: 3.33cqw;
+  line-height: 0.96;
+}
+
+/* Right description */
+.hero-description {
+  left: 63.06%;
+  top: 64.35%;
+  width: 28.61%;
+}
+
+.hero-description p {
+  font-size: 0.9cqw;
+  line-height: 1.8;
+}
+
+/* Search bar: 550 x 60 */
+.hero-search {
+  left: 30.9%;
+  top: 86.96%;
+  width: 38.19%;
+  height: 7.18%;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero-navbar {
+    left: 5%;
+    width: 90%;
+  }
+
+  .nav-links {
+    gap: 2.5cqw;
+  }
+
+  .hero-background-title {
+    font-size: 5cqw;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .beauty-hero {
+    min-width: 0;
+  }
+
+  .hero-navbar {
+    top: 4%;
+    left: 4%;
+    width: 92%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-navbar button {
+    padding: 0.6cqw 1.3cqw;
+    font-size: 2cqw;
+  }
+
+  .hero-background-title {
+    font-size: 5cqw;
+  }
+}
