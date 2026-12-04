@@ -1,7 +1,8 @@
 
 import React from "react";
 import logo from "../assets/logo.svg";
-
+import arrow from "../assets/arrow.svg";
+import arroww from "../assets/arroww.svg";
 export default function Navbar() {
   return (
     <nav className="absolute left-0 top-0 z-50 flex w-full items-center justify-between px-[6%] py-[22px] lg:px-[8%]">
@@ -52,29 +53,32 @@ export default function Navbar() {
       {/* Authentication Buttons */}
       <div className="flex items-center gap-[10px]">
 
-        {/* Login */}
-        <button
-          type="button"
-          className="flex items-center gap-2 rounded-full border border-[#574950] px-[12px] py-[7px] text-[12px] text-[#35282e] transition hover:bg-[#35282e] hover:text-white sm:px-[17px]"
-        >
-          <span className="flex h-[20px] w-[20px] items-center justify-center overflow-hidden rounded-full bg-[#ce4770]">
-            <img
-              src={logo}
-              alt="Logo"
-              className="h-full w-full object-cover"
-            />
-          </span>
-          Login
-        </button>
+{/* Login */}
+<button
+  type="button"
+  className="flex items-center gap-2 rounded-full border border-[#574950] px-[12px] py-[7px] text-[12px] text-[#35282e] transition hover:bg-[#35282e] hover:text-white sm:px-[17px]"
+>
+  Login
 
-        {/* Register */}
-        <button
-          type="button"
-          className="rounded-full bg-[#ce4770] px-[12px] py-[7px] text-[12px] text-white transition hover:bg-[#b93660] sm:px-[17px]"
-        >
-          Register ↗
-        </button>
+  <img
+    src={arrow}
+    alt="Arrow"
+    className="h-[14px] w-[14px] object-contain"
+  />
+</button>
+{/* Register */}
+<button
+  type="button"
+  className="flex items-center gap-2 rounded-full bg-[#ce4770] px-[12px] py-[7px] text-[12px] text-white transition hover:bg-[#b93660] sm:px-[17px]"
+>
+  Register
 
+  <img
+    src={arroww}
+    alt="Arrow"
+    className="h-[14px] w-[14px] object-contain"
+  />
+</button>
       </div>
     </nav>
   );

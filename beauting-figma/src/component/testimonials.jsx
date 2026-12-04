@@ -196,16 +196,25 @@ export default function Testimonials() {
         </div>
 
         {/* Right Moving Testimonials */}
-        <div className="relative flex min-w-0 flex-col justify-center gap-[12px] lg:translate-x-[-5px]">
+     {/* Right Moving Testimonials */}
+<div className="relative flex min-w-0 flex-col justify-center gap-[12px] overflow-hidden lg:translate-x-[-5px]">
 
-          {/* Background Blur */}
-          <div className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-[#fff0f4] opacity-70 blur-[70px]" />
+  {/* Background Blur */}
+  <div className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-[#fff0f4] opacity-70 blur-[70px]" />
 
-          <MovingRow items={firstRow} />
+  {/* First Row */}
+  <MovingRow items={firstRow} />
 
-          <MovingRow items={secondRow} reverse />
+  {/* Second Row */}
+  <MovingRow items={secondRow} reverse />
 
-        </div>
+  {/* Left White Fade */}
+  <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-[65px] bg-gradient-to-r from-white via-white/80 to-transparent" />
+
+  {/* Right White Fade */}
+  <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-[65px] bg-gradient-to-l from-white via-white/80 to-transparent" />
+
+</div>
 
       </div>
     </section>

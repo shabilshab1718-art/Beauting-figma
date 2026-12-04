@@ -1,6 +1,7 @@
 
 import React from "react";
 import partnerImage from "../assets/facebresh.png";
+import boxicons from "../assets/boxicons.svg";
 
 const features = [
   {
@@ -19,24 +20,6 @@ const features = [
     subtitle: "Bookings",
   },
 ];
-
-function SparkleIcon() {
-  return (
-    <svg
-      width="18"
-      height="18"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.7"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" />
-      <path d="m19 14 .9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14Z" />
-    </svg>
-  );
-}
 
 function ArrowIcon() {
   return (
@@ -61,10 +44,17 @@ function ArrowIcon() {
 function Feature({ feature }) {
   return (
     <div className="flex min-h-[102px] flex-1 flex-col items-center justify-start gap-[12px] border-r border-[#f1e9ec] px-2 text-center last:border-r-0">
-      <div className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-[#fff0f4] text-[#df7897] transition duration-300 hover:bg-[#ce4770] hover:text-white">
-        <SparkleIcon />
+
+      {/* Feature Icon */}
+      <div className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-[#fff0f4] transition duration-300 hover:bg-[#ce4770]">
+        <img
+          src={boxicons}
+          alt="Feature icon"
+          className="h-[18px] w-[18px] object-contain"
+        />
       </div>
 
+      {/* Feature Text */}
       <div className="text-[12px] font-medium leading-[15px] text-[#30252a]">
         <p>{feature.title}</p>
         <p>{feature.subtitle}</p>
@@ -126,7 +116,7 @@ export default function BecomePartner() {
           </div>
         </div>
 
-        {/* Right Image - facebresh.png */}
+        {/* Right Image */}
         <div className="h-[280px] w-full overflow-hidden rounded-[20px] bg-[#fff3f6] sm:h-[380px] lg:h-[418px]">
           <img
             src={partnerImage}

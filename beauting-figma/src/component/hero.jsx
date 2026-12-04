@@ -4,6 +4,8 @@ import Navbar from "./navbar";
 
 import girl from "../assets/girl.png";
 import brush from "../assets/brush.png";
+import arroww from "../assets/arroww.svg";
+import arrow from "../assets/arrow.svg";
 
 export default function Hero() {
   return (
@@ -21,21 +23,21 @@ export default function Hero() {
       <div className="absolute inset-0 z-[1] bg-[#fff5f7]/20" />
 
       {/* Background Heading */}
-      <h1 className="absolute left-1/2 top-[410px] z-[2] -translate-x-1/2 whitespace-nowrap text-center font-sans text-[45px] font-extrabold tracking-[2px] text-[#fce1e8] sm:top-[300px] sm:text-[100px] lg:top-[200px] lg:text-[110px]">
+      <h1 className="absolute left-1/2 top-[350px] z-[2] -translate-x-1/2 whitespace-nowrap text-center font-sans text-[45px] font-extrabold tracking-[2px] text-[#fce1e8] sm:top-[250px] sm:text-[90px] lg:top-[100px] lg:text-[110px]">
         YOUR BEAUTY, YOUR WAY
       </h1>
 
-      {/* Center Beauty Model Image */}
-      <div className="absolute bottom-0 left-1/2 z-[5] h-[500px] w-[290px] -translate-x-1/2 sm:h-[580px] sm:w-[360px] lg:left-[52%] lg:h-[660px] lg:w-[440px] lg:-translate-x-1/2">
-        <img
-          src={girl}
-          alt="Beauty model"
-          className="h-full w-full object-contain object-bottom"
-        />
-      </div>
+     {/* Center Beauty Model Image */}
+<div className="absolute left-1/2 top-[120px] z-[5] h-[500px] w-[290px] -translate-x-1/2 sm:top-[120px] sm:h-[580px] sm:w-[360px] lg:left-[388px] lg:top-[120px] lg:h-[640px] lg:w-[665px] lg:translate-x-0">
+  <img
+    src={girl}
+    alt="Beauty model"
+    className="h-full w-full object-contain object-bottom"
+  />
+</div>
 
       {/* Right Makeup Brush Image */}
-      <div className="absolute bottom-[70px] right-[-7%] z-[8] h-[480px] w-[300px] sm:right-[10%] sm:h-[250px] sm:w-[240px] lg:bottom-[330px] lg:right-[-1%] lg:h-[240px] lg:w-[270px]">
+      <div className="absolute bottom-[200px] right-[-7%] z-[8] h-[480px] w-[300px] sm:right-[10%] sm:h-[250px] sm:w-[240px] lg:bottom-[230px] lg:right-[-1%] lg:h-[350px] lg:w-[300px]">
         <img
           src={brush}
           alt="Makeup brush"
@@ -49,9 +51,8 @@ export default function Hero() {
       </div>
 
       {/* Main Left Heading */}
-      <div className="absolute left-[6%] top-[190px] z-20 font-serif sm:left-[8%] sm:top-[210px] lg:left-[9%] lg:top-[245px]">
+      <div className="absolute left-[6%] top-[190px] z-20 font-serif sm:left-[8%] sm:top-[210px] lg:left-[9%] lg:top-[350px]">
         <h2 className="text-[36px] font-bold leading-[0.96] tracking-[-1.5px] sm:text-[48px] lg:text-[58px]">
-
           <span className="block text-[#cf4770]">
             Beauty &
           </span>
@@ -67,12 +68,11 @@ export default function Hero() {
           <span className="block font-normal text-[#382a30]">
             Your Doorstep.
           </span>
-
         </h2>
       </div>
 
       {/* Right Description */}
-      <div className="absolute right-[5%] top-[390px] z-20 w-[90%] text-center sm:low-[430px] sm:w-[330px] lg:right-[8%] lg:top-[450px] lg:w-[350px]">
+      <div className="absolute right-[5%] top-[390px] z-20 w-[90%] text-center sm:top-[430px] sm:w-[330px] lg:right-[8%] lg:top-[450px] lg:w-[350px]">
 
         <p className="text-[12px] leading-[1.8] text-[#5c5055] sm:text-[13px]">
           Discover trusted beauty professionals, explore services
@@ -81,14 +81,34 @@ export default function Hero() {
         </p>
 
         {/* Action Buttons */}
-        <div className="mt-[18px] flex flex-wrap items-center justify-center gap-[12px]">
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
 
-          <button className="whitespace-nowrap rounded-full bg-[#ce4770] px-[19px] py-[11px] text-[12px] font-medium text-white transition hover:-translate-y-1 hover:bg-[#b73560]">
-            Explore Services ↗
+          {/* Explore Services */}
+          <button
+            type="button"
+            className="flex items-center gap-2 whitespace-nowrap rounded-full bg-[#ce4770] px-[19px] py-[11px] text-[12px] font-medium text-white transition hover:-translate-y-1 hover:bg-[#b73560]"
+          >
+            Explore Services
+
+            <img
+              src={arroww}
+              alt="Arrow"
+              className="h-[14px] w-[14px] object-contain"
+            />
           </button>
 
-          <button className="whitespace-nowrap rounded-full border border-[#51434a] bg-white/50 px-[19px] py-[11px] text-[12px] font-medium text-[#352a30] transition hover:-translate-y-1 hover:bg-[#352a30] hover:text-white">
-            Become a Partner ↗
+          {/* Become a Partner */}
+          <button
+            type="button"
+            className="flex items-center gap-2 whitespace-nowrap rounded-full border border-[#51434a] bg-white/50 px-[19px] py-[11px] text-[12px] font-medium text-[#352a30] transition hover:-translate-y-1 hover:bg-[#352a30] hover:text-white"
+          >
+            Become a Partner
+
+            <img
+              src={arrow}
+              alt="Arrow"
+              className="h-[14px] w-[14px] object-contain"
+            />
           </button>
 
         </div>
